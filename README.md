@@ -40,4 +40,4 @@ Basquete, futebol e retratos em uma página só, com HTML, CSS e JavaScript puro
 
 ## Bora conversar?
 
-Projeto, ideia ou jogo para fotografar: me chama em **[fernandolrpthomaz@gmail.com](mailto:fernandolrpthomaz@gmail.com)**.
+Projeto, ideia ou jogo para fotografar: me chama em **[felucaswk@gmail.com](mailto:felucaswk@gmail.com)**.
